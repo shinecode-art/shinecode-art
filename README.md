@@ -18,6 +18,12 @@ Small online sellers upload a sales file, see charts and ask questions in their 
 
 Python · FastAPI · SQLite · Next.js · TypeScript
 
+### [Document Q&A](https://github.com/shinecode-art/document-qa)
+
+Answers questions about your documents and shows the exact passage behind each answer, highlighted in the file.
+
+Python · FastAPI · React · TypeScript · Claude API
+
 ### [Image search](https://github.com/shinecode-art/image-search)
 
 Finds your photos when you describe what is in them, or from a similar photo. The AI model runs on your own computer, so photos stay private.
