@@ -24,6 +24,12 @@ Answers questions about your documents and shows the exact passage behind each a
 
 Python · FastAPI · React · TypeScript · Claude API
 
+### [Receipt data extractor](https://github.com/shinecode-art/receipt-extractor)
+
+Turns receipt photos into editable data and a spreadsheet. Plain code checks that the amounts add up, which helps catch misread numbers.
+
+Python · FastAPI · Next.js · TypeScript · Claude API
+
 ### [Image search](https://github.com/shinecode-art/image-search)
 
 Finds your photos when you describe what is in them, or from a similar photo. The AI model runs on your own computer, so photos stay private.
