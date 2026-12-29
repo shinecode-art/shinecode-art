@@ -18,6 +18,24 @@ Small online sellers upload a sales file, see charts and ask questions in their 
 
 Python · FastAPI · SQLite · Next.js · TypeScript
 
+### [Image search](https://github.com/shinecode-art/image-search)
+
+Finds your photos when you describe what is in them, or from a similar photo. The AI model runs on your own computer, so photos stay private.
+
+Python · PyTorch · FastAPI · React
+
+### [Live team board](https://github.com/shinecode-art/live-team-board)
+
+A task board a team shares by link. Everyone sees changes as they happen, and work done offline is sent when the connection returns.
+
+TypeScript · React · Node.js · WebSockets · SQLite
+
+### [Budget dashboard](https://github.com/shinecode-art/budget-dashboard)
+
+Tracks spending against monthly budgets. It imports the CSV files banks export, and importing the same file twice adds nothing twice.
+
+TypeScript · Next.js · PostgreSQL
+
 ## Open source
 
 - **[ONEARMY/community-platform](https://github.com/ONEARMY/community-platform/pull/5280)**: stricter TypeScript checks across the app (draft pull request)
