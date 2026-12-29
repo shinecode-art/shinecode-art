@@ -24,4 +24,4 @@ Python · FastAPI · SQLite · Next.js · TypeScript
 - **[Careersume](https://github.com/ahnafthaqeef/careersume/pull/2)**: dark mode with a toggle (open pull request)
 - **[Malaysian AI projects](https://github.com/shinecode-art/malaysian-ai-projects)**: a list of projects by other Malaysian developers, with credit to each author
 
-I use AI coding assistants, and commits made with one say so.
+I use AI coding assistants, and my projects say so.
