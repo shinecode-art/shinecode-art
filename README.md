@@ -2,7 +2,7 @@
 
 I build AI tools and full-stack web apps with Python, TypeScript and React. I'm open to new work.
 
-[Portfolio and contact](https://amir-portfolio-dev.netlify.app/)
+[Portfolio and contact](https://shinecode-art.github.io)
 
 ## Projects
 
